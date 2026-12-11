@@ -12,6 +12,7 @@ AI-driven UX · HCI · Autonomous Vehicle & Mobility.
 
 | 날짜 | 내용 |
 |------|------|
+| 2026-12-11 | Publications: 국제학회 맨 위에 ICRA 2027 투고 논문 1편 추가 (Submitted 표시, 서지 한 줄만) |
 | 2026-07-14 | 히어로 리디자인 롤백, Rose Chang 형광펜 드로잉 애니메이션만 추가 |
 | 2026-07-14 | Publications: 웹 검증 서지정보 반영 (전체 저자·권호·페이지·DOI 링크, SAE 2026 정정) |
 | 2026-07-14 | Publications: 그룹 소제목 확대 + 형광펜 하이라이트 |
